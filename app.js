@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-answer]').forEach(button=>button.addEventListener('click',()=>{const out=document.getElementById('feedback');if(button.dataset.answer==='study'){out.textContent='Дұрыс! “I study English every day.”';out.style.color='#8ee6b0'}else{out.textContent='Қайта байқап көр. “I” есімдігімен негізгі етістік қолданылады.';out.style.color='#ffbd8b'}}));
